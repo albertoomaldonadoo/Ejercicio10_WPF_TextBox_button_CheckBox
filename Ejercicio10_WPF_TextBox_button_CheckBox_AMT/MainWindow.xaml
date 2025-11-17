@@ -1,0 +1,14 @@
+﻿<Window x:Class="Ejercicio10_WPF_TextBox_button_CheckBox_AMT.MainWindow"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        Title="Ejercicio 1" Height="350" Width="500"
+        Background="Gray">
+    <Grid>
+        <TextBox Margin="20"
+                 AcceptsReturn="True"
+                 TextWrapping="Wrap"
+                 VerticalScrollBarVisibility="Auto"
+                 SpellCheck.IsEnabled="True"
+                 Language="es-ES"/>
+    </Grid>
+</Window>

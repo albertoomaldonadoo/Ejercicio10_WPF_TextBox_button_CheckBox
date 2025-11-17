@@ -1,0 +1,16 @@
+﻿<Window x:Class="Ejercicio3.MainWindow"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        Title="Ejercicio 3" Height="300" Width="400">
+    <Grid>
+        <Button x:Name="btnCentrado"
+                Content="Botón"
+                Width="150"
+                Height="50"
+                Background="Green"
+                Foreground="Red"
+                HorizontalAlignment="Center"
+                VerticalAlignment="Center"
+                MouseEnter="btnCentrado_MouseEnter"/>
+    </Grid>
+</Window>
